@@ -1,7 +1,7 @@
 url: https://www.ccap.ac.uk/
-status: up
-code: 200
-responseTime: 2634
-lastUpdated: 2026-11-29T03:23:49.129Z
+status: down
+code: 500
+responseTime: 463
+lastUpdated: 2026-11-30T01:04:33.434Z
 startTime: 2026-04-08T20:54:30.921Z
 generator: Upptime <https://github.com/upptime/upptime>
