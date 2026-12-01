@@ -6,6 +6,8 @@ sites:
     url: https://www.ccap.ac.uk/
   - name: CCAP Catalogue
     url: https://www.ccap.ac.uk/catalogue
+  - name: Challenger
+    url: https://challenger-expedition.sams.ac.uk/
   - name: Fios na Mara
     url: https://dataservices.sams.ac.uk/fios-na-mara
   - name: HAB Reports
