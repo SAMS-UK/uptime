@@ -1,7 +1,7 @@
 url: https://ifcb-data.sams.ac.uk/
-status: up
-code: 200
-responseTime: 2432
-lastUpdated: 2026-12-03T14:29:56.945Z
+status: down
+code: 502
+responseTime: 3823
+lastUpdated: 2026-12-03T15:20:25.729Z
 startTime: 2025-09-05T16:44:09.316Z
 generator: Upptime <https://github.com/upptime/upptime>
