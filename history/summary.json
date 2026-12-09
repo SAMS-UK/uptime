@@ -169,17 +169,17 @@
     "url": "https://ifcb-data.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/ifcb-data.sams.ac.uk.ico",
     "slug": "ifcb-dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "92.68%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.63%",
-    "uptimeMonth": "96.50%",
+    "uptimeDay": "98.70%",
+    "uptimeWeek": "96.44%",
+    "uptimeMonth": "96.46%",
     "uptimeYear": "95.76%",
-    "time": 7083,
-    "timeDay": 3384,
-    "timeWeek": 2478,
-    "timeMonth": 3425,
-    "timeYear": 6668,
+    "time": 7071,
+    "timeDay": 2701,
+    "timeWeek": 2442,
+    "timeMonth": 3388,
+    "timeYear": 6653,
     "dailyMinutesDown": {
       "2025-12-14": 25,
       "2025-12-16": 74,
@@ -219,7 +219,7 @@
       "2026-12-01": 724,
       "2026-11-30": 470,
       "2026-12-03": 340,
-      "2026-12-09": 0
+      "2026-12-09": 19
     }
   },
   {
