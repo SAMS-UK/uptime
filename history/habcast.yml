@@ -1,7 +1,7 @@
 url: https://dataservices.sams.ac.uk/habcastApp/
-status: down
-code: 500
-responseTime: 52328
-lastUpdated: 2026-12-10T16:10:55.523Z
+status: up
+code: 200
+responseTime: 790
+lastUpdated: 2026-12-11T11:42:50.452Z
 startTime: 2026-09-18T12:07:48.646Z
 generator: Upptime <https://github.com/upptime/upptime>
