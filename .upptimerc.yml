@@ -24,7 +24,8 @@ sites:
     url: https://skatespotter.sams.ac.uk/
   - name: Thredds
     url: https://thredds.sams.ac.uk/thredds/catalog/catalog.html
-
+  - name: Test shhit
+    url: https://something.that.doesnt.exist.sams.ac.uk/  
 status-website:
   publish: true
   baseUrl: /uptime
