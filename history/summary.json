@@ -322,18 +322,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/something.that.doesnt.exist.sams.ac.uk.ico",
     "slug": "test-shhit",
     "status": "down",
-    "uptime": "43.02%",
-    "uptimeDay": "43.02%",
-    "uptimeWeek": "43.02%",
-    "uptimeMonth": "43.02%",
-    "uptimeYear": "43.02%",
+    "uptime": "30.73%",
+    "uptimeDay": "30.73%",
+    "uptimeWeek": "30.73%",
+    "uptimeMonth": "30.73%",
+    "uptimeYear": "30.73%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 0
+      "2026-12-16": 1
     }
   }
 ]
