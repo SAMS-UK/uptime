@@ -13,7 +13,7 @@
     "time": 1335,
     "timeDay": 1922,
     "timeWeek": 1785,
-    "timeMonth": 1590,
+    "timeMonth": 1603,
     "timeYear": 1335,
     "dailyMinutesDown": {
       "2026-10-15": 124,
@@ -36,7 +36,7 @@
     "time": 1145,
     "timeDay": 19293,
     "timeWeek": 8377,
-    "timeMonth": 3262,
+    "timeMonth": 3337,
     "timeYear": 1145,
     "dailyMinutesDown": {
       "2026-05-04": 101,
@@ -52,11 +52,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/challenger-expedition.sams.ac.uk.ico",
     "slug": "challenger",
     "status": "up",
-    "uptime": "98.07%",
+    "uptime": "98.08%",
     "uptimeDay": "97.18%",
     "uptimeWeek": "97.91%",
-    "uptimeMonth": "98.07%",
-    "uptimeYear": "98.07%",
+    "uptimeMonth": "98.08%",
+    "uptimeYear": "98.08%",
     "time": 885,
     "timeDay": 860,
     "timeWeek": 893,
@@ -77,13 +77,13 @@
     "status": "up",
     "uptime": "97.93%",
     "uptimeDay": "97.83%",
-    "uptimeWeek": "94.46%",
+    "uptimeWeek": "95.65%",
     "uptimeMonth": "97.54%",
     "uptimeYear": "97.93%",
     "time": 2692,
     "timeDay": 5301,
     "timeWeek": 3859,
-    "timeMonth": 2880,
+    "timeMonth": 2906,
     "timeYear": 2692,
     "dailyMinutesDown": {
       "2026-11-11": 41,
@@ -144,11 +144,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
     "status": "up",
-    "uptime": "92.73%",
-    "uptimeDay": "99.24%",
-    "uptimeWeek": "83.83%",
-    "uptimeMonth": "94.34%",
-    "uptimeYear": "92.73%",
+    "uptime": "92.74%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "85.13%",
+    "uptimeMonth": "94.64%",
+    "uptimeYear": "92.74%",
     "time": 4434,
     "timeDay": 4099,
     "timeWeek": 7814,
@@ -169,8 +169,7 @@
       "2026-12-03": 225,
       "2026-12-08": 125,
       "2026-12-10": 920,
-      "2026-12-11": 746,
-      "2026-12-17": 11
+      "2026-12-11": 746
     }
   },
   {
@@ -180,14 +179,14 @@
     "slug": "ifcb-dashboard",
     "status": "up",
     "uptime": "92.73%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "95.71%",
-    "uptimeMonth": "95.38%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.96%",
+    "uptimeMonth": "95.40%",
     "uptimeYear": "95.69%",
     "time": 7079,
     "timeDay": 5871,
     "timeWeek": 7263,
-    "timeMonth": 4743,
+    "timeMonth": 4769,
     "timeYear": 6601,
     "dailyMinutesDown": {
       "2026-01-28": 133,
@@ -228,8 +227,7 @@
       "2026-12-03": 340,
       "2026-12-09": 19,
       "2026-12-10": 442,
-      "2026-12-11": 22,
-      "2026-12-17": 6
+      "2026-12-11": 22
     }
   },
   {
@@ -246,7 +244,7 @@
     "time": 575,
     "timeDay": 638,
     "timeWeek": 589,
-    "timeMonth": 550,
+    "timeMonth": 556,
     "timeYear": 573,
     "dailyMinutesDown": {
       "2026-10-15": 124
@@ -266,7 +264,7 @@
     "time": 571,
     "timeDay": 666,
     "timeWeek": 639,
-    "timeMonth": 588,
+    "timeMonth": 593,
     "timeYear": 577,
     "dailyMinutesDown": {
       "2026-10-15": 125
@@ -279,14 +277,14 @@
     "slug": "thredds",
     "status": "up",
     "uptime": "97.96%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.81%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.83%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "98.25%",
     "time": 999,
     "timeDay": 849,
     "timeWeek": 810,
-    "timeMonth": 789,
+    "timeMonth": 794,
     "timeYear": 981,
     "dailyMinutesDown": {
       "2026-01-27": 37,
@@ -317,8 +315,7 @@
       "2026-11-05": 192,
       "2026-11-09": 182,
       "2026-12-03": 224,
-      "2026-12-11": 18,
-      "2026-12-17": 1
+      "2026-12-11": 18
     }
   }
 ]
