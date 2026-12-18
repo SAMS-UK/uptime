@@ -51,22 +51,23 @@
     "url": "https://challenger-expedition.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/challenger-expedition.sams.ac.uk.ico",
     "slug": "challenger",
-    "status": "up",
-    "uptime": "98.14%",
-    "uptimeDay": "98.60%",
-    "uptimeWeek": "97.71%",
-    "uptimeMonth": "98.14%",
-    "uptimeYear": "98.14%",
+    "status": "down",
+    "uptime": "98.08%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "98.40%",
+    "uptimeMonth": "98.08%",
+    "uptimeYear": "98.08%",
     "time": 889,
-    "timeDay": 942,
-    "timeWeek": 904,
+    "timeDay": 1005,
+    "timeWeek": 891,
     "timeMonth": 889,
     "timeYear": 889,
     "dailyMinutesDown": {
       "2026-12-03": 225,
       "2026-12-11": 109,
       "2026-12-15": 60,
-      "2026-12-17": 60
+      "2026-12-17": 60,
+      "2026-12-18": 20
     }
   },
   {
@@ -74,15 +75,15 @@
     "url": "https://dataservices.sams.ac.uk/fios-na-mara",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "fios-na-mara",
-    "status": "up",
-    "uptime": "97.90%",
-    "uptimeDay": "96.09%",
-    "uptimeWeek": "97.89%",
-    "uptimeMonth": "97.41%",
-    "uptimeYear": "97.90%",
+    "status": "down",
+    "uptime": "97.89%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "98.37%",
+    "uptimeMonth": "97.38%",
+    "uptimeYear": "97.89%",
     "time": 2679,
-    "timeDay": 2442,
-    "timeWeek": 3849,
+    "timeDay": 2539,
+    "timeWeek": 3242,
     "timeMonth": 2891,
     "timeYear": 2679,
     "dailyMinutesDown": {
@@ -94,7 +95,7 @@
       "2026-12-11": 78,
       "2026-12-15": 47,
       "2026-12-17": 73,
-      "2026-12-18": 16
+      "2026-12-18": 31
     }
   },
   {
@@ -144,15 +145,15 @@
     "url": "https://dataservices.sams.ac.uk/habcastApp/",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
-    "status": "up",
+    "status": "down",
     "uptime": "92.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "95.29%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "95.27%",
     "uptimeYear": "92.85%",
     "time": 4424,
-    "timeDay": 3818,
-    "timeWeek": 3931,
+    "timeDay": 3526,
+    "timeWeek": 3888,
     "timeMonth": 5894,
     "timeYear": 4424,
     "dailyMinutesDown": {
@@ -170,7 +171,8 @@
       "2026-12-03": 225,
       "2026-12-08": 125,
       "2026-12-10": 920,
-      "2026-12-11": 746
+      "2026-12-11": 746,
+      "2026-12-18": 10
     }
   },
   {
@@ -178,15 +180,15 @@
     "url": "https://ifcb-data.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/ifcb-data.sams.ac.uk.ico",
     "slug": "ifcb-dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "92.75%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "95.40%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "95.39%",
     "uptimeYear": "95.69%",
     "time": 7073,
-    "timeDay": 5728,
-    "timeWeek": 7362,
+    "timeDay": 5714,
+    "timeWeek": 5719,
     "timeMonth": 4834,
     "timeYear": 6588,
     "dailyMinutesDown": {
@@ -228,7 +230,8 @@
       "2026-12-03": 340,
       "2026-12-09": 19,
       "2026-12-10": 442,
-      "2026-12-11": 22
+      "2026-12-11": 22,
+      "2026-12-18": 5
     }
   },
   {
@@ -276,15 +279,15 @@
     "url": "https://thredds.sams.ac.uk/thredds/catalog/catalog.html",
     "icon": "https://icons.duckduckgo.com/ip3/thredds.sams.ac.uk.ico",
     "slug": "thredds",
-    "status": "up",
+    "status": "down",
     "uptime": "97.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "98.25%",
     "time": 999,
-    "timeDay": 886,
-    "timeWeek": 813,
+    "timeDay": 1025,
+    "timeWeek": 816,
     "timeMonth": 799,
     "timeYear": 982,
     "dailyMinutesDown": {
@@ -316,7 +319,8 @@
       "2026-11-05": 192,
       "2026-11-09": 182,
       "2026-12-03": 224,
-      "2026-12-11": 18
+      "2026-12-11": 18,
+      "2026-12-18": 0
     }
   }
 ]
