@@ -145,17 +145,17 @@
     "url": "https://dataservices.sams.ac.uk/habcastApp/",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
-    "status": "up",
+    "status": "down",
     "uptime": "92.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "95.29%",
     "uptimeYear": "92.90%",
-    "time": 4413,
-    "timeDay": 3718,
-    "timeWeek": 3894,
-    "timeMonth": 5864,
-    "timeYear": 4413,
+    "time": 4767,
+    "timeDay": 18828,
+    "timeWeek": 6403,
+    "timeMonth": 6679,
+    "timeYear": 4767,
     "dailyMinutesDown": {
       "2026-10-15": 25,
       "2026-10-23": 542,
@@ -171,7 +171,8 @@
       "2026-12-03": 225,
       "2026-12-08": 125,
       "2026-12-10": 920,
-      "2026-12-11": 746
+      "2026-12-11": 746,
+      "2026-12-19": 1
     }
   },
   {
