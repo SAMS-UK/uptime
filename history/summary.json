@@ -51,17 +51,17 @@
     "url": "https://challenger-expedition.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/challenger-expedition.sams.ac.uk.ico",
     "slug": "challenger",
-    "status": "down",
+    "status": "up",
     "uptime": "98.23%",
-    "uptimeDay": "98.64%",
-    "uptimeWeek": "98.40%",
+    "uptimeDay": "98.57%",
+    "uptimeWeek": "98.39%",
     "uptimeMonth": "98.23%",
     "uptimeYear": "98.23%",
-    "time": 889,
-    "timeDay": 956,
-    "timeWeek": 895,
-    "timeMonth": 889,
-    "timeYear": 889,
+    "time": 897,
+    "timeDay": 1059,
+    "timeWeek": 912,
+    "timeMonth": 897,
+    "timeYear": 897,
     "dailyMinutesDown": {
       "2026-12-03": 225,
       "2026-12-11": 109,
@@ -70,7 +70,7 @@
       "2026-12-18": 20,
       "2026-12-19": 20,
       "2026-12-21": 20,
-      "2026-12-22": 20
+      "2026-12-22": 21
     }
   },
   {
@@ -78,17 +78,17 @@
     "url": "https://dataservices.sams.ac.uk/fios-na-mara",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "fios-na-mara",
-    "status": "down",
+    "status": "up",
     "uptime": "98.00%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "98.37%",
+    "uptimeDay": "98.91%",
+    "uptimeWeek": "98.36%",
     "uptimeMonth": "97.51%",
     "uptimeYear": "98.00%",
-    "time": 2649,
-    "timeDay": 2291,
-    "timeWeek": 3279,
-    "timeMonth": 2905,
-    "timeYear": 2649,
+    "time": 2652,
+    "timeDay": 2571,
+    "timeWeek": 3253,
+    "timeMonth": 2904,
+    "timeYear": 2652,
     "dailyMinutesDown": {
       "2026-11-11": 41,
       "2026-11-19": 107,
@@ -101,7 +101,7 @@
       "2026-12-18": 32,
       "2026-12-19": 15,
       "2026-12-21": 16,
-      "2026-12-22": 15
+      "2026-12-22": 16
     }
   },
   {
@@ -151,17 +151,17 @@
     "url": "https://dataservices.sams.ac.uk/habcastApp/",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
-    "status": "down",
+    "status": "up",
     "uptime": "93.12%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.67%",
-    "uptimeMonth": "95.22%",
+    "uptimeDay": "99.24%",
+    "uptimeWeek": "99.66%",
+    "uptimeMonth": "95.21%",
     "uptimeYear": "93.12%",
-    "time": 4713,
-    "timeDay": 826,
-    "timeWeek": 6280,
-    "timeMonth": 6567,
-    "timeYear": 4713,
+    "time": 4704,
+    "timeDay": 2228,
+    "timeWeek": 6141,
+    "timeMonth": 6514,
+    "timeYear": 4704,
     "dailyMinutesDown": {
       "2026-10-15": 25,
       "2026-10-23": 542,
@@ -179,7 +179,7 @@
       "2026-12-10": 920,
       "2026-12-11": 746,
       "2026-12-19": 23,
-      "2026-12-22": 10
+      "2026-12-22": 11
     }
   },
   {
@@ -187,17 +187,17 @@
     "url": "https://ifcb-data.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/ifcb-data.sams.ac.uk.ico",
     "slug": "ifcb-dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "92.81%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "95.39%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "95.38%",
     "uptimeYear": "95.69%",
-    "time": 7048,
-    "timeDay": 5193,
-    "timeWeek": 5711,
-    "timeMonth": 5027,
-    "timeYear": 6539,
+    "time": 7042,
+    "timeDay": 5522,
+    "timeWeek": 5720,
+    "timeMonth": 5043,
+    "timeYear": 6537,
     "dailyMinutesDown": {
       "2026-01-28": 133,
       "2026-02-10": 178,
@@ -238,7 +238,7 @@
       "2026-12-09": 19,
       "2026-12-10": 442,
       "2026-12-11": 22,
-      "2026-12-22": 5
+      "2026-12-22": 6
     }
   },
   {
@@ -286,16 +286,16 @@
     "url": "https://thredds.sams.ac.uk/thredds/catalog/catalog.html",
     "icon": "https://icons.duckduckgo.com/ip3/thredds.sams.ac.uk.ico",
     "slug": "thredds",
-    "status": "down",
+    "status": "up",
     "uptime": "97.98%",
-    "uptimeDay": "98.90%",
-    "uptimeWeek": "99.84%",
+    "uptimeDay": "98.82%",
+    "uptimeWeek": "99.83%",
     "uptimeMonth": "99.41%",
     "uptimeYear": "98.25%",
     "time": 995,
-    "timeDay": 711,
-    "timeWeek": 807,
-    "timeMonth": 804,
+    "timeDay": 760,
+    "timeWeek": 810,
+    "timeMonth": 805,
     "timeYear": 980,
     "dailyMinutesDown": {
       "2026-01-27": 37,
@@ -327,7 +327,7 @@
       "2026-11-09": 182,
       "2026-12-03": 224,
       "2026-12-11": 18,
-      "2026-12-22": 16
+      "2026-12-22": 17
     }
   }
 ]
