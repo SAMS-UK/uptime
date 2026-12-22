@@ -51,17 +51,17 @@
     "url": "https://challenger-expedition.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/challenger-expedition.sams.ac.uk.ico",
     "slug": "challenger",
-    "status": "down",
-    "uptime": "98.17%",
-    "uptimeDay": "97.20%",
-    "uptimeWeek": "98.19%",
-    "uptimeMonth": "98.17%",
-    "uptimeYear": "98.17%",
-    "time": 897,
-    "timeDay": 1059,
-    "timeWeek": 912,
-    "timeMonth": 897,
-    "timeYear": 897,
+    "status": "up",
+    "uptime": "98.16%",
+    "uptimeDay": "97.00%",
+    "uptimeWeek": "98.16%",
+    "uptimeMonth": "98.16%",
+    "uptimeYear": "98.16%",
+    "time": 885,
+    "timeDay": 864,
+    "timeWeek": 886,
+    "timeMonth": 885,
+    "timeYear": 885,
     "dailyMinutesDown": {
       "2026-12-03": 225,
       "2026-12-11": 109,
@@ -70,7 +70,7 @@
       "2026-12-18": 20,
       "2026-12-19": 20,
       "2026-12-21": 20,
-      "2026-12-22": 41
+      "2026-12-22": 44
     }
   },
   {
@@ -78,16 +78,16 @@
     "url": "https://dataservices.sams.ac.uk/fios-na-mara",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "fios-na-mara",
-    "status": "down",
-    "uptime": "97.98%",
-    "uptimeDay": "97.88%",
-    "uptimeWeek": "98.21%",
-    "uptimeMonth": "97.48%",
-    "uptimeYear": "97.98%",
+    "status": "up",
+    "uptime": "97.93%",
+    "uptimeDay": "95.84%",
+    "uptimeWeek": "97.92%",
+    "uptimeMonth": "97.41%",
+    "uptimeYear": "97.93%",
     "time": 2652,
-    "timeDay": 2571,
-    "timeWeek": 3253,
-    "timeMonth": 2904,
+    "timeDay": 2606,
+    "timeWeek": 3222,
+    "timeMonth": 2899,
     "timeYear": 2652,
     "dailyMinutesDown": {
       "2026-11-11": 41,
@@ -101,7 +101,7 @@
       "2026-12-18": 32,
       "2026-12-19": 15,
       "2026-12-21": 16,
-      "2026-12-22": 31
+      "2026-12-22": 60
     }
   },
   {
@@ -151,17 +151,17 @@
     "url": "https://dataservices.sams.ac.uk/habcastApp/",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
-    "status": "down",
-    "uptime": "93.13%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.67%",
-    "uptimeMonth": "95.22%",
-    "uptimeYear": "93.13%",
-    "time": 4704,
-    "timeDay": 2228,
-    "timeWeek": 6141,
-    "timeMonth": 6514,
-    "timeYear": 4704,
+    "status": "up",
+    "uptime": "93.12%",
+    "uptimeDay": "98.44%",
+    "uptimeWeek": "99.55%",
+    "uptimeMonth": "95.19%",
+    "uptimeYear": "93.12%",
+    "time": 4698,
+    "timeDay": 2768,
+    "timeWeek": 6026,
+    "timeMonth": 6467,
+    "timeYear": 4698,
     "dailyMinutesDown": {
       "2026-10-15": 25,
       "2026-10-23": 542,
@@ -179,7 +179,7 @@
       "2026-12-10": 920,
       "2026-12-11": 746,
       "2026-12-19": 23,
-      "2026-12-22": 10
+      "2026-12-22": 22
     }
   },
   {
@@ -187,17 +187,17 @@
     "url": "https://ifcb-data.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/ifcb-data.sams.ac.uk.ico",
     "slug": "ifcb-dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "92.81%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "95.39%",
-    "uptimeYear": "95.69%",
-    "time": 7039,
-    "timeDay": 5522,
-    "timeWeek": 5720,
-    "timeMonth": 5043,
-    "timeYear": 6537,
+    "uptimeDay": "97.60%",
+    "uptimeWeek": "99.66%",
+    "uptimeMonth": "95.32%",
+    "uptimeYear": "95.68%",
+    "time": 7034,
+    "timeDay": 5669,
+    "timeWeek": 5734,
+    "timeMonth": 5061,
+    "timeYear": 6535,
     "dailyMinutesDown": {
       "2026-01-28": 133,
       "2026-02-10": 178,
@@ -238,7 +238,7 @@
       "2026-12-09": 19,
       "2026-12-10": 442,
       "2026-12-11": 22,
-      "2026-12-22": 5
+      "2026-12-22": 35
     }
   },
   {
@@ -286,16 +286,16 @@
     "url": "https://thredds.sams.ac.uk/thredds/catalog/catalog.html",
     "icon": "https://icons.duckduckgo.com/ip3/thredds.sams.ac.uk.ico",
     "slug": "thredds",
-    "status": "down",
-    "uptime": "97.98%",
-    "uptimeDay": "98.89%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.41%",
-    "uptimeYear": "98.25%",
+    "status": "up",
+    "uptime": "97.97%",
+    "uptimeDay": "96.85%",
+    "uptimeWeek": "99.55%",
+    "uptimeMonth": "99.34%",
+    "uptimeYear": "98.24%",
     "time": 995,
-    "timeDay": 760,
-    "timeWeek": 810,
-    "timeMonth": 805,
+    "timeDay": 818,
+    "timeWeek": 820,
+    "timeMonth": 809,
     "timeYear": 980,
     "dailyMinutesDown": {
       "2026-01-27": 37,
@@ -327,7 +327,7 @@
       "2026-11-09": 182,
       "2026-12-03": 224,
       "2026-12-11": 18,
-      "2026-12-22": 16
+      "2026-12-22": 46
     }
   }
 ]
