@@ -282,17 +282,17 @@
     "url": "https://thredds.sams.ac.uk/thredds/catalog/catalog.html",
     "icon": "https://icons.duckduckgo.com/ip3/thredds.sams.ac.uk.ico",
     "slug": "thredds",
-    "status": "down",
+    "status": "up",
     "uptime": "97.98%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.45%",
+    "uptimeDay": "98.92%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.41%",
     "uptimeYear": "98.25%",
-    "time": 996,
-    "timeDay": 791,
-    "timeWeek": 819,
-    "timeMonth": 808,
-    "timeYear": 981,
+    "time": 995,
+    "timeDay": 711,
+    "timeWeek": 807,
+    "timeMonth": 804,
+    "timeYear": 980,
     "dailyMinutesDown": {
       "2026-01-27": 37,
       "2026-01-28": 133,
@@ -323,7 +323,7 @@
       "2026-11-09": 182,
       "2026-12-03": 224,
       "2026-12-11": 18,
-      "2026-12-22": 0
+      "2026-12-22": 16
     }
   }
 ]
