@@ -51,12 +51,12 @@
     "url": "https://challenger-expedition.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/challenger-expedition.sams.ac.uk.ico",
     "slug": "challenger",
-    "status": "up",
-    "uptime": "98.29%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.59%",
-    "uptimeMonth": "98.29%",
-    "uptimeYear": "98.29%",
+    "status": "down",
+    "uptime": "98.23%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "98.40%",
+    "uptimeMonth": "98.23%",
+    "uptimeYear": "98.23%",
     "time": 889,
     "timeDay": 956,
     "timeWeek": 895,
@@ -69,7 +69,8 @@
       "2026-12-17": 60,
       "2026-12-18": 20,
       "2026-12-19": 20,
-      "2026-12-21": 20
+      "2026-12-21": 20,
+      "2026-12-22": 20
     }
   },
   {
@@ -77,12 +78,12 @@
     "url": "https://dataservices.sams.ac.uk/fios-na-mara",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "fios-na-mara",
-    "status": "up",
-    "uptime": "98.02%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.52%",
-    "uptimeMonth": "97.55%",
-    "uptimeYear": "98.02%",
+    "status": "down",
+    "uptime": "98.00%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "98.37%",
+    "uptimeMonth": "97.51%",
+    "uptimeYear": "98.00%",
     "time": 2649,
     "timeDay": 2291,
     "timeWeek": 3279,
@@ -99,7 +100,8 @@
       "2026-12-17": 73,
       "2026-12-18": 32,
       "2026-12-19": 15,
-      "2026-12-21": 16
+      "2026-12-21": 16,
+      "2026-12-22": 15
     }
   },
   {
@@ -149,12 +151,12 @@
     "url": "https://dataservices.sams.ac.uk/habcastApp/",
     "icon": "https://icons.duckduckgo.com/ip3/dataservices.sams.ac.uk.ico",
     "slug": "habcast",
-    "status": "up",
-    "uptime": "93.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "95.24%",
-    "uptimeYear": "93.13%",
+    "status": "down",
+    "uptime": "93.12%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "95.22%",
+    "uptimeYear": "93.12%",
     "time": 4713,
     "timeDay": 826,
     "timeWeek": 6280,
@@ -176,7 +178,8 @@
       "2026-12-08": 125,
       "2026-12-10": 920,
       "2026-12-11": 746,
-      "2026-12-19": 23
+      "2026-12-19": 23,
+      "2026-12-22": 10
     }
   },
   {
@@ -184,11 +187,11 @@
     "url": "https://ifcb-data.sams.ac.uk/",
     "icon": "https://icons.duckduckgo.com/ip3/ifcb-data.sams.ac.uk.ico",
     "slug": "ifcb-dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "92.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.40%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "95.39%",
     "uptimeYear": "95.69%",
     "time": 7048,
     "timeDay": 5193,
@@ -234,7 +237,8 @@
       "2026-12-03": 340,
       "2026-12-09": 19,
       "2026-12-10": 442,
-      "2026-12-11": 22
+      "2026-12-11": 22,
+      "2026-12-22": 5
     }
   },
   {
@@ -282,10 +286,10 @@
     "url": "https://thredds.sams.ac.uk/thredds/catalog/catalog.html",
     "icon": "https://icons.duckduckgo.com/ip3/thredds.sams.ac.uk.ico",
     "slug": "thredds",
-    "status": "up",
+    "status": "down",
     "uptime": "97.98%",
-    "uptimeDay": "98.92%",
-    "uptimeWeek": "99.85%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.84%",
     "uptimeMonth": "99.41%",
     "uptimeYear": "98.25%",
     "time": 995,
